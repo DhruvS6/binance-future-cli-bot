@@ -16,7 +16,8 @@ def order(symbol:str,
           side:str,
           order_type:str,
           quantity:float,
-          price:float=None):
+          price:float=None,
+          stop_price:float=None):
 
     setup_logger()
 
@@ -29,6 +30,9 @@ def order(symbol:str,
     if order_type=="LIMIT" and price is None:
         print("Price required in LIMIT")
         return
+    if order_type == "STOP_LIMIT" and (price is None or stop_price is None):
+        print("STOP_LIMIT requires --price and --stop-price")
+        return
 
     binance_client = BinanceClient(API_KEY,API_SECRET)
 
@@ -36,7 +40,13 @@ def order(symbol:str,
     print(symbol, side, order_type, quantity, price)
 
     try:
-        res = binance_client.place_order(symbol, side, order_type, quantity, price)
+        res = binance_client.place_order(symbol, side, order_type, quantity, price,stop_price)
+
+        if not res or "orderId" not in res:
+            print("FAILED – Order not created")
+            return
+
+
 
         print("Order Response:")
         print("Order ID: ", res.get("orderId"))
@@ -45,6 +55,8 @@ def order(symbol:str,
         print("Avg Price:", res.get("avgPrice"))
         # print(res)
         print("\nSUCCESS")
+
+
 
         time.sleep(5)
 
