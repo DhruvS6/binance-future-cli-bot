@@ -44,31 +44,3 @@
 2026-02-07 00:20:30,793 - INFO - Response: {'orderId': 12140845711, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ1722f75dd910a4baad35c3', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770403830782}
 2026-02-07 00:20:35,795 - INFO - Fetching order 12140845711
 2026-02-07 00:20:35,975 - INFO - Order Status Response: {'orderId': 12140845711, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJ1722f75dd910a4baad35c3', 'price': '0.00', 'avgPrice': '70089.20000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQuote': '700.89200', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1770403830782, 'updateTime': 1770403830782}
-2026-02-07 00:37:11,582 - INFO - Sending Order Request
-2026-02-07 00:37:11,583 - ERROR - API Error: API Secret required for private endpoints
-2026-02-07 00:40:12,660 - INFO - Sending Order Request
-2026-02-07 00:40:12,661 - ERROR - API Error: API Secret required for private endpoints
-2026-02-07 00:40:24,925 - INFO - Sending Order Request
-2026-02-07 00:40:24,925 - ERROR - API Error: API Secret required for private endpoints
-2026-02-07 00:41:24,659 - INFO - Sending Order Request
-2026-02-07 00:41:24,660 - ERROR - API Error: API Secret required for private endpoints
-2026-02-07 00:43:00,691 - INFO - Sending Order Request
-2026-02-07 00:43:01,178 - ERROR - API Error: APIError(code=-1102): Mandatory parameter 'triggerprice' was not sent, was empty/null, or malformed.
-2026-02-07 00:44:29,835 - INFO - Sending Order Request
-2026-02-07 00:44:30,349 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
-2026-02-07 00:45:51,217 - INFO - Sending Order Request
-2026-02-07 00:45:51,771 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
-2026-02-07 00:46:05,406 - INFO - Sending Order Request
-2026-02-07 00:46:05,912 - INFO - Response: {'algoId': 1000000010745474, 'clientAlgoId': 'x-Cb7ytekJca9dc580bcb45963bf6ca6', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.010', 'algoStatus': 'NEW', 'triggerPrice': '90000.00', 'price': '46100.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1770405365871, 'updateTime': 1770405365876, 'triggerTime': 0, 'goodTillDate': 0}
-2026-02-07 00:46:10,914 - INFO - Fetching order None
-2026-02-07 00:46:11,058 - ERROR - Get Order Error: APIError(code=-1102): Param 'orderid' or 'origclientorderid' must be sent, but both were empty/null!
-2026-02-07 00:48:02,321 - INFO - Sending Order Request
-2026-02-07 00:48:02,921 - INFO - Response: {'algoId': 1000000010746225, 'clientAlgoId': 'x-Cb7ytekJa7b85be8f06e0f35844291', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.010', 'algoStatus': 'NEW', 'triggerPrice': '90000.00', 'price': '46100.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1770405482915, 'updateTime': 1770405482917, 'triggerTime': 0, 'goodTillDate': 0}
-2026-02-07 00:48:29,459 - INFO - Sending Order Request
-2026-02-07 00:48:30,061 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
-2026-02-07 00:50:30,480 - INFO - Sending Order Request
-2026-02-07 00:50:31,052 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
-2026-02-07 00:51:19,447 - INFO - Sending Order Request
-2026-02-07 00:51:20,172 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
-2026-02-07 00:51:39,197 - INFO - Sending Order Request
-2026-02-07 00:51:39,932 - ERROR - API Error: APIError(code=-2021): Order would immediately trigger.
