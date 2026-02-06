@@ -1,0 +1,46 @@
+2026-02-06 23:04:35,078 - INFO - Sending Order Request
+2026-02-06 23:04:36,237 - INFO - Response: {}
+2026-02-06 23:06:10,384 - INFO - Sending Order Request
+2026-02-06 23:06:11,500 - INFO - Response: {}
+2026-02-06 23:21:29,188 - INFO - Sending Order Request
+2026-02-06 23:21:30,223 - INFO - Response: {}
+2026-02-06 23:49:11,956 - INFO - Sending Order Request
+2026-02-06 23:49:13,070 - INFO - Response: {}
+2026-02-06 23:50:49,145 - INFO - Sending Order Request
+2026-02-06 23:50:50,509 - INFO - Response: {}
+2026-02-06 23:58:36,545 - INFO - Sending Order Request
+2026-02-06 23:58:37,552 - INFO - Response: {}
+2026-02-06 23:59:09,037 - INFO - Sending Order Request
+2026-02-06 23:59:10,068 - INFO - Response: {}
+2026-02-07 00:00:58,907 - INFO - Sending Order Request
+2026-02-07 00:00:59,950 - INFO - Response: {}
+2026-02-07 00:02:05,161 - INFO - Sending Order Request
+2026-02-07 00:02:05,761 - INFO - Response: {'orderId': 12140742871, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJadf5e865c0d5a2f79999b4', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770402725744}
+2026-02-07 00:02:28,155 - INFO - Sending Order Request
+2026-02-07 00:02:28,669 - INFO - Response: {'orderId': 12140746145, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJfac2d68a65dca667c564f6', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770402748666}
+2026-02-07 00:04:29,856 - INFO - Sending Order Request
+2026-02-07 00:04:30,620 - ERROR - API Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-07 00:05:18,317 - INFO - Sending Order Request
+2026-02-07 00:05:19,102 - INFO - Response: {'orderId': 12140762124, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJdc6abdb4f28618377fe4c4', 'price': '20000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770402919098}
+2026-02-07 00:05:56,218 - INFO - Sending Order Request
+2026-02-07 00:05:57,016 - INFO - Response: {'orderId': 12140765498, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ9d48627f7c9358a3fcdace', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770402957011}
+2026-02-07 00:09:50,687 - INFO - Sending Order Request
+2026-02-07 00:09:51,568 - INFO - Response: {'orderId': 12140788386, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3d99e3ad53d245b81ebe98', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770403191541}
+2026-02-07 00:09:56,569 - INFO - Fetching order 12140788386
+2026-02-07 00:09:56,785 - INFO - Order Status Response: {'orderId': 12140788386, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJ3d99e3ad53d245b81ebe98', 'price': '0.00', 'avgPrice': '70155.70000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQuote': '701.55700', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1770403191541, 'updateTime': 1770403191541}
+2026-02-07 00:11:45,158 - INFO - Sending Order Request
+2026-02-07 00:11:45,930 - INFO - Response: {'orderId': 12140798755, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7da2398bc8ca68aa513b0f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770403305927}
+2026-02-07 00:11:50,931 - INFO - Fetching order 12140798755
+2026-02-07 00:11:51,075 - INFO - Order Status Response: {'orderId': 12140798755, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJ7da2398bc8ca68aa513b0f', 'price': '0.00', 'avgPrice': '70096.60000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQuote': '700.96600', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1770403305927, 'updateTime': 1770403305927}
+2026-02-07 00:17:34,077 - INFO - Sending Order Request
+2026-02-07 00:17:34,078 - ERROR - API Error: API Secret required for private endpoints
+2026-02-07 00:17:45,078 - INFO - Sending Order Request
+2026-02-07 00:17:45,079 - ERROR - API Error: API Secret required for private endpoints
+2026-02-07 00:17:58,074 - INFO - Sending Order Request
+2026-02-07 00:17:58,075 - ERROR - API Error: API Secret required for private endpoints
+2026-02-07 00:19:24,413 - INFO - Sending Order Request
+2026-02-07 00:19:25,202 - ERROR - API Error: APIError(code=-2014): API-key format invalid.
+2026-02-07 00:20:30,038 - INFO - Sending Order Request
+2026-02-07 00:20:30,793 - INFO - Response: {'orderId': 12140845711, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ1722f75dd910a4baad35c3', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770403830782}
+2026-02-07 00:20:35,795 - INFO - Fetching order 12140845711
+2026-02-07 00:20:35,975 - INFO - Order Status Response: {'orderId': 12140845711, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJ1722f75dd910a4baad35c3', 'price': '0.00', 'avgPrice': '70089.20000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQuote': '700.89200', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1770403830782, 'updateTime': 1770403830782}
